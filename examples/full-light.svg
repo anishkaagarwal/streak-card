@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200" viewBox="0 0 600 200">
+  <style>
+    .num { font: 700 30px 'Segoe UI', Ubuntu, sans-serif; fill: #1f2328; }
+    .side { font: 700 28px 'Segoe UI', Ubuntu, sans-serif; fill: #1f2328; }
+    .lbl { font: 700 16px 'Segoe UI', Ubuntu, sans-serif; fill: #0969da; }
+    .slbl { font: 400 14px 'Segoe UI', Ubuntu, sans-serif; fill: #1f2328; }
+    .date { font: 400 13px 'Segoe UI', Ubuntu, sans-serif; fill: #59636e; }
+  </style>
+  <rect width="600" height="200" rx="6" fill="#ffffff"/>
+  <line x1="200" y1="28" x2="200" y2="172" stroke="#d1d9e0" stroke-width="1"/>
+  <line x1="400" y1="28" x2="400" y2="172" stroke="#d1d9e0" stroke-width="1"/>
+  <text class="side" x="100" y="82" text-anchor="middle">222</text>
+  <text class="slbl" x="100" y="146" text-anchor="middle">Total Contributions</text>
+  <text class="date" x="100" y="174" text-anchor="middle">Dec 7, 2025 - Present</text>
+  <circle cx="300" cy="71" r="40" fill="none" stroke="#0969da" stroke-width="5"
+          stroke-dasharray="225 26" stroke-dashoffset="-13" transform="rotate(-90 300 71)"/>
+  <g transform="translate(288 18)" fill="#cf222e"><path d="M12 0c.6 4.3-1.4 6.6-3.4 9C6.6 11.4 4.5 13.8 4.5 17.5 4.5 22 8 25.5 12 25.5s7.5-3.5 7.5-8c0-3-1.5-5.3-3-7.2-.3 1.6-1.2 2.8-2.4 3.4.6-4.3-.4-9.8-2.1-13.7z"/><path d="M12 23c-2 0-3.5-1.5-3.5-3.4 0-1.9 1.4-3 2.4-4.2.2 1 .8 1.6 1.6 1.9.1-1.2.7-2.4 1.8-3.3.3 1.5 1.2 2.6 1.2 4.2 0 2.4-1.5 4.8-3.5 4.8z" fill="#ffffff"/></g>
+  <text class="num" x="300" y="82" text-anchor="middle">4</text>
+  <text class="lbl" x="300" y="146" text-anchor="middle">Current Streak</text>
+  <text class="date" x="300" y="174" text-anchor="middle">Dec 8 - Dec 11</text>
+  <text class="side" x="500" y="82" text-anchor="middle">11</text>
+  <text class="slbl" x="500" y="146" text-anchor="middle">Longest Streak</text>
+  <text class="date" x="500" y="174" text-anchor="middle">Nov 24 - Dec 4</text>
+</svg>

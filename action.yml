@@ -1,0 +1,36 @@
+name: Contribution Streak Card
+description: Render your GitHub contribution streak as an SVG card inside your own workflow, with no external service.
+author: anishkaagarwal
+branding:
+  icon: activity
+  color: purple
+
+inputs:
+  username:
+    description: GitHub login whose streak to render.
+    default: ${{ github.repository_owner }}
+  token:
+    description: Token for the GitHub GraphQL API. The workflow's GITHUB_TOKEN is enough.
+    default: ${{ github.token }}
+  output:
+    description: Path of the SVG file to write.
+    default: streak.svg
+  theme:
+    description: "Colour theme: tokyonight, dark or light."
+    default: tokyonight
+  layout:
+    description: "compact (current streak only, 300x200) or full (total, current and longest streak, 600x200)."
+    default: compact
+
+runs:
+  using: composite
+  steps:
+    - name: Render streak card
+      shell: bash
+      env:
+        STREAK_USERNAME: ${{ inputs.username }}
+        STREAK_TOKEN: ${{ inputs.token }}
+        STREAK_OUTPUT: ${{ inputs.output }}
+        STREAK_THEME: ${{ inputs.theme }}
+        STREAK_LAYOUT: ${{ inputs.layout }}
+      run: python3 "$GITHUB_ACTION_PATH/streak.py"
